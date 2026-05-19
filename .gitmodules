@@ -1,0 +1,18 @@
+[submodule "autenticacion-service"]
+	path = autenticacion-service
+	url = https://github.com/Anys-VS/autenticacion-service.git
+[submodule "usuario-service"]
+	path = usuario-service
+	url = https://github.com/Anys-VS/usuario-service.git
+[submodule "carrito-service"]
+	path = carrito-service
+	url = https://github.com/CaroCatF/carrito-service.git
+[submodule "producto-service"]
+	path = producto-service
+	url = https://github.com/CaroCatF/producto-service.git
+[submodule "ecommerce-orden"]
+	path = ecommerce-orden
+	url = https://github.com/Pab-Gom/ecommerce-orden.git
+[submodule "ecommerce-pago"]
+	path = ecommerce-pago
+	url = https://github.com/Pab-Gom/ecommerce-pago.git
